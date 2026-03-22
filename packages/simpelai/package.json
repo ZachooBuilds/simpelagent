@@ -1,0 +1,59 @@
+{
+  "name": "@zachoobuilds/simpelai-sdk",
+  "version": "0.1.8",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ZachooBuilds/simpelai"
+  },
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com",
+    "access": "restricted"
+  },
+  "description": "SimpelAI SDK — generate text, visualise DSL, and embed chat",
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "require": "./dist/index.cjs"
+    },
+    "./react": {
+      "types": "./dist/react.d.ts",
+      "import": "./dist/react.js",
+      "require": "./dist/react.cjs"
+    }
+  },
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsup",
+    "dev": "tsup --watch"
+  },
+  "peerDependencies": {
+    "react": ">=18",
+    "react-dom": ">=18"
+  },
+  "peerDependenciesMeta": {
+    "react": { "optional": true },
+    "react-dom": { "optional": true }
+  },
+  "dependencies": {
+    "zod": "^4.0.0",
+    "@openuidev/lang-react": "^0.1.0",
+    "@openuidev/react-ui": "^0.9.16",
+    "convex": "^1.32.0",
+    "@convex-dev/agent": "^0.6.0-alpha.1",
+    "lucide-react": "^0.577.0",
+    "motion": "^12.35.2"
+  },
+  "devDependencies": {
+    "tsup": "^8.4.0",
+    "typescript": "^5.8.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0"
+  }
+}
